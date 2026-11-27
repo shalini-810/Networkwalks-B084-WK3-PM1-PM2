@@ -9,7 +9,7 @@ The objective of these activities is to understand how password hashes can be an
 ## 📌 Practical Modules
 
 | Module | Activity | Description |
-|---|---|---|---|
+|---|---|---|
 | W3-PM1 | Password Cracking with JTR | Practiced password cracking using John the Ripper to understand hash-based password recovery. |
 | W3-PM2 | Password Cracking with NW Tools | Explored password-cracking techniques using NetworkWalks tools. |
 
